@@ -1,0 +1,35 @@
+*,
+html{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #eaebed;
+}
+.judul{
+  color: #eaebed;
+  background-color: #006989;
+  text-align: center;
+  font-size: 12px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  box-shadow: 0 0 10px #006989;
+}
+.Apa{
+  margin: 15px;
+  color: #006989;
+  line-height: 1.6rem;
+}
+.Jenis{
+  margin: 15px;
+  color: #006989;
+}
+.Jenis ul li{
+  margin-left: 20px;
+}
+.d1, .d2, .d3{
+  margin: 15px;
+  color: #006989;
+  line-height: 1.6rem;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Materi array buatt aurel tercintaa</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="judul">
+    <h1>Materi Array (C++)</h1>
+    <h2>Buat Aurel Tercintaa</h2>
+  </div>
+  
+  <div class="Apa">
+    <h2>Apa itu Array (C++)?</h2>
+    <p>Array di C++ adalah kumpulan variabel dengan tipe data yang sama, disimpan dalam satu tempat (memori) dan diakses dengan indeks (indeks adalah suatu bilangan di semua bahasa program yang bilangan nya dimulai dari 0 bukan dari 1)
+    </p>
+  </div>
+  
+  <div class="Jenis">
+    <h2>Beberapa dimensi Array</h2>
+    <ul>
+      <li>Ada Array 1 dimensi</li>
+      <li>Ada Array 2 dimensi</li>
+      <li>Ada Array 3 dimensi atau multidimensi</li>
+    </ul>
+  </div>
+  
+  <div class="d1">
+    <h3>Array 1 dimensi</h3>
+    <p>Array 1 dimensi adalah array yang hanya punya satu baris data dan diakses dengan satu indeks.Biasanya digunakan untuk menyimpan data sejenis dalam satu urutan, seperti daftar nilai, umur, atau harga barang.
+    </p>
+    <br>
+    <p>
+      Contoh program:
+      <object data="array 1d.cpp" type="text/plain" width="100%" height="200"></object>
+    </p>
+    <p>
+      Array nya ada di: <br>"int angka[5] = {10, 20, 30, 40, 50};"<br>([5] Array untuk baris)<br><br>
+      -> angka[5] untuk jumlah Array nya<br>
+      -> cout << angka[0] untuk memanggil Array ke 1 (karena index jadi 1 = 0)
+    </p>
+  </div>
+  
+  <div class="d2">
+    <h3>Array 2 dimensi</h3>
+    <p>Array 2 dimensi adalah array yang punya dua indeks: baris dan kolom. Biasanya dipakai untuk menyimpan data dalam bentuk tabel atau matriks.
+    </p>
+    <br>
+    <p>
+      Contoh program:
+      <object data="array 2d.cpp" type="text/plain" width="100%" height="200"></object>
+    </p>
+    <p>
+      Array nya ada di: <br>"int angka[2][3] = {1, 2, 3}, {4, 5 ,6}"<br>([2] Array untuk baris, dan [3] untuk column atau kolom ke bawah)<br><br>
+      -> angka[2][3] untuk jumlah Array nya<br>
+      -> cout << angka[0][0] untuk memanggil Array baris ke 1 dan column atau kolom ke 1 (karena index jadi 1 = 0)<br>
+      ->kotak pertama untuk baris, kotak kedua untuk kolom
+    </p>
+  </div>
+  
+  <div class="d3">
+    <h3>Array 3 dimensi</h3>
+    <p>Array 3 dimensi adalah kumpulan data yang tersusun dalam tiga lapisan (baris, kolom, dan lapisan). Bisa dibayangin seperti tumpukan kotak yang berisi angka atau data. Setiap elemen diakses dengan tiga indeks, misalnya angka[x][y][z].
+    </p>
+    <br>
+    <p>
+      Contoh program:
+      <object data="array 3d.cpp" type="text/plain" width="100%" height="350"></object>
+    </p>
+    <p>
+      Array nya ada di: <br>"int angka[2][2][2] = {
+        { {1, 2}, {3, 4} },
+        { {5, 6}, {7, 8} }
+    }; <br>([2] Array untuk baris, dan [2] untuk column atau kolom ke bawah, dan [2] untuk lapisan)<br><br>
+      -> angka[2][2][2] untuk jumlah Array nya<br>
+      -> cout << angka[0][0][0] untuk memanggil Array baris ke 1 dan column atau kolom ke 1 dan lapisan ke 1 (karena index jadi 1 = 0)<br>
+      ->kotak pertama untuk baris, kotak kedua untuk kolom, kotak ketiga untuk lapisan
+  </div>
+  
+</body>
+</html>
